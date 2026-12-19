@@ -18,18 +18,18 @@ Each AI model was given a single, complex prompt to create a fully functional, s
 * **Exporting:** PDF generation and clipboard support.
 
 ## 📂 Repository Structure
-* `/gemini.html`: The raw output from Gemini 3.0 Thinking.
-* `/gpt.html`: The raw output from GPT-5.
-* `/claude.html`: The raw output from Claude 4.6 (Coming Soon).
-* `/index.html`: The "Perfected Version" (Human/AI Synergy).
+* `gemini/index.html`: The raw output from Gemini 3.0 Thinking.
+* `chatgpt/index.html`: The raw output from GPT-5.
+* `claude/index.html`: The raw output from Claude 4.6.
+* `main/index.html`: The "Perfected Version" (Human/AI Synergy).
 
 ---
 
-# 🏆 The Perfected Build: `/index.html`
+# 🏆 The Perfected Build: `main/index.html`
 
-While the raw AI files demonstrate the baseline capabilities of LLMs in a "one-shot" environment, `/index.html` represents the **Ultimate Edge Application**. Through iterative development, we abandoned heavy, battery-draining libraries (like Tesseract.js and OpenCV) and engineered a purely serverless, offline-first, mobile-native scanner that runs entirely in the browser.
+While the raw AI files demonstrate the baseline capabilities of LLMs in a "one-shot" environment, `main/index.html` represents the **Ultimate Edge Application**. Through iterative development, we abandoned heavy, battery-draining libraries (like Tesseract.js and OpenCV) and engineered a purely serverless, offline-first, mobile-native scanner that runs entirely in the browser.
 
-Here is a technical deep-dive into the custom engines powering the `index.html` app.
+Here is a technical deep-dive into the custom engines powering the `main/index.html` app.
 
 ### 1. Motion-Stability Autoscan Engine
 True "autoscan" usually requires heavy computer vision libraries to detect edges, which can crash mobile browsers and drain batteries. To solve this, Openscan AI uses a highly optimized **Motion-Stability Algorithm**:
